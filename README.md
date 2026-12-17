@@ -112,6 +112,30 @@ If the requested information is not found in the retrieved document chunks, the 
 
 This demonstrates the integration of LLM-based tool calling with a basic Retrieval-Augmented Generation (RAG) pipeline.
 
+## Application Screenshots
+
+The following screenshots demonstrate the main features and functionality of UniGuide.
+
+### 1. Document Upload
+Shows how users upload a university guide (DOCX) through the sidebar to build the knowledge base.
+
+![Document Upload](screenshots/document_upload.png)
+
+### 2. RAG-Based Answer with Source
+Demonstrates how UniGuide retrieves relevant document chunks and generates an answer grounded in the uploaded university guide, including its source.
+
+![RAG Answer with Source](screenshots/rag_answer.png)
+
+### 3. GPA Calculation
+Shows the agent selecting and executing the `calculate_gpa` tool to calculate a student's weighted GPA.
+
+![GPA Calculation](screenshots/gpa_calculation.png)
+
+### 4. Conversation Memory
+Demonstrates how UniGuide uses previous messages to remember student information and maintain context throughout a conversation.
+
+![Conversation Memory](screenshots/conversation_memory.png)
+
 ## Important notes
 
 - The supplied Northstar University guide is a fictional educational sample.
